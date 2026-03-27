@@ -1,0 +1,7 @@
+GPA: 3.73333
+CA: 20cr, 4
+ISDB: 20cr, 3.5
+DC: 20cr, 2.9
+P: 20cr, 4
+MATH: 20cr, 4
+ADT: 20cr, 4
